@@ -24,7 +24,7 @@
 
 <a href="https://github.com/feelgxxd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-signal-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sec-signal-light.svg"><img alt="04 signal" src="assets/sec-signal-dark.svg" width="100%"></picture></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/signal-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/signal-light.svg"><img alt="contributions over the last year as a level meter: 558 in total, 105 active days, best week 132 (week of 2026-11-15), longest streak 26 days." src="assets/signal-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/signal-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/signal-light.svg"><img alt="contributions over the last year as a level meter: 540 in total, 100 active days, best week 132 (week of 2026-11-15), longest streak 26 days." src="assets/signal-dark.svg" width="100%"></picture>
 
 <details><summary><sub>signal, month by month</sub></summary>
 
@@ -35,15 +35,15 @@
 | feb 2026 | 23 |
 | mar 2026 | 12 |
 | apr 2026 | 6 |
-| may 2026 | 23 |
+| may 2026 | 3 |
 | jun 2026 | 16 |
 | jul 2026 | 0 |
 | aug 2026 | 4 |
 | sep 2026 | 6 |
 | oct 2026 | 31 |
 | nov 2026 | 313 |
-| dec 2026 | 58 |
-| **last year** | **558** |
+| dec 2026 | 60 |
+| **last year** | **540** |
 
 </details>
 
